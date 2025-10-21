@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shah Alam Miyan — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <div class="container">
+        <header class="nav">
+            <div class="brand">
+                <div class="logo">
+                    <img src="assets/shah1.jpg" alt="Shah logo" style="width:100%;height:100%;object-fit:cover">
+                </div>
+                <div>
+                    <h1>Shah Alam</h1>
+                    <div style="font-size:12px;color:var(--muted)">B.Tech CSE • Dev Bhoomi Uttarakhand University</div>
+                </div>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#project">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a class="tag" href="#project">Holography</a>
+                <button class="burger" id="menuBtn" aria-label="Open menu"><i class='bx bx-menu'></i></button>
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <main id="home" class="hero">
+            <div class="hero-card fade-in">
+                <span class="eyebrow">Student • Developer</span>
+                <div class="intro">
+                    <h2>Hello — I’m <span style="color:var(--accent)">Shah Alam</span></h2>
+                    <p class="muted">First-year B.Tech (CSE) student at Dev Bhoomi Uttarakhand University. I build small
+                        projects to learn software development, algorithms, and systems. Currently exploring holography
+                        and physics for my thesis.</p>
+
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+                        <a class="btn" href="#project">View Project</a>
+                        <a class="btn secondary" href="#contact">Contact</a>
+                    </div>
+
+                    <div style="margin-top:18px;display:flex;gap:14px;align-items:center">
+                        <div style="display:flex;gap:8px;align-items:center">
+                            <img src="assets/shah2.png" alt="small"
+                                style="width:48px;height:48px;border-radius:8px;object-fit:cover;box-shadow:var(--shadow)">
+                            <div>
+                                <div style="font-weight:800">ERP ID</div>
+                                <div class="muted">24BTCSE0209</div>
+                            </div>
+                        </div>
+
+                        <div style="margin-left:18px;display:flex;gap:8px;align-items:center">
+                            <div style="font-weight:800">Thesis</div>
+                            <div class="muted">Eng. Physics — Holography</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="portrait fade-in">
+                <div class="frame">
+                    <img src="assets/shah1.jpg" alt="Shah portrait">
+                </div>
+            </div>
+        </main>
+
+        <!-- ABOUT + SKILLS -->
+        <section id="about">
+            <div class="about-grid grid">
+                <div class="card fade-in">
+                    <h2 class="section-title">About Me</h2>
+                    <p>I’m a passionate learner diving into software development, systems, algorithms, and holography. I
+                        enjoy building small projects, experimenting with sensors and optics, and writing clean code.
+                    </p>
+
+                    <h3 style="margin-top:14px">Education</h3>
+                    <div class="edu">
+                        <div class="edu-item">
+                            <div class="dot">B</div>
+                            <div>
+                                <div style="font-weight:700">B.Tech — Computer Science</div>
+                                <div class="muted">Dev Bhoomi Uttarakhand University</div>
+                            </div>
+                        </div>
+
+                        <div class="edu-item">
+                            <div class="dot">24</div>
+                            <div>
+                                <div style="font-weight:700">ERP ID</div>
+                                <div class="muted">24BTCSE0209</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top:14px">Skills</h3>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">Python</span>
+                        <span class="skill">C Programming</span>
+                        <span class="skill">Holography (Research)</span>
+                    </div>
+                </div>
+
+                <aside class="card fade-in">
+                    <h2 class="section-title">Quick Links</h2>
+                    <p class="muted">Use these links to quickly access parts of the site or share your work.</p>
+                    <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px">
+                        <a class="btn" href="#project">Featured Project</a>
+                        <a class="btn secondary" href="#contact">Hire / Mentor</a>
+                        <a class="btn secondary" href="https://github.com/" target="_blank">GitHub</a>
+                    </div>
+
+                    <div style="margin-top:16px">
+                        <h3 class="muted">Social</h3>
+                        <div style="display:flex;gap:10px;margin-top:8px">
+                            <a href="#"><i class='bx bxl-facebook-circle'
+                                    style="font-size:22px;color:var(--muted)"></i></a>
+                            <a href="#"><i class='bx bxl-instagram' style="font-size:22px;color:var(--muted)"></i></a>
+                            <a href="#"><i class='bx bxl-github' style="font-size:22px;color:var(--muted)"></i></a>
+                            <a href="#"><i class='bx bxl-linkedin-square'
+                                    style="font-size:22px;color:var(--muted)"></i></a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- PROJECT -->
+        <section id="project">
+            <h2 class="section-title">Featured Project — All About Holography</h2>
+            <p class="muted">Thesis project exploring holography principles, types, and applications. Below are images
+                and key points from the project.</p>
+
+            <div class="project-grid grid" style="margin-top:18px">
+                <div class="project-card card fade-in">
+                    <img src="assets/shah3.webp" alt="holo-1">
+                    <div class="meta">
+                        <h3 style="margin:4px 0">What is Holography?</h3>
+                        <p class="muted" style="font-size:14px">Recording light wavefronts to recreate 3D images—applied
+                            in security, art, education and research.</p>
+                    </div>
+                </div>
+
+                <div class="project-card card fade-in">
+                    <img src="assets/shah4.jpg" alt="holo-2">
+                    <div class="meta">
+                        <h3 style="margin:4px 0">History & Timeline</h3>
+                        <p class="muted" style="font-size:14px">From Dennis Gabor (1947) to computer-generated
+                            holograms—laser technology was pivotal.</p>
+                    </div>
+                </div>
+
+                <div class="project-card card fade-in">
+                    <img src="assets/shah5.jpg" alt="holo-3">
+                    <div class="meta">
+                        <h3 style="margin:4px 0">Types & Techniques</h3>
+                        <p class="muted" style="font-size:14px">Transmission, reflection, integral and
+                            computer-generated holograms—each with unique uses.</p>
+                    </div>
+                </div>
+
+                <div class="project-card card fade-in">
+                    <img src="assets/shah6.jpg" alt="holo-4">
+                    <div class="meta">
+                        <h3 style="margin:4px 0">Applications</h3>
+                        <p class="muted" style="font-size:14px">Security, medicine, advertising, and interactive
+                            education tools.</p>
+                    </div>
+                </div>
+
+                <div class="project-card card fade-in">
+                    <img src="assets/shah7.jpg" alt="holo-5">
+                    <div class="meta">
+                        <h3 style="margin:4px 0">Computer-Generated</h3>
+                        <p class="muted" style="font-size:14px">Digital algorithms recreate holograms—useful for
+                            prototyping and displays.</p>
+                    </div>
+                </div>
+
+                <div class="project-card card fade-in">
+                    <img src="assets/shah8.jpg" alt="holo-6">
+                    <div class="meta">
+                        <h3 style="margin:4px 0">Future Prospects</h3>
+                        <p class="muted" style="font-size:14px">Integration with VR/AR and AI for immersive experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:18px" class="card fade-in">
+                <h3>Project Details</h3>
+                <ul style="color:var(--muted);margin-top:8px">
+                    <li>Principles: Interference, diffraction, coherence.</li>
+                    <li>Challenges: Recording media, laser stability, reconstruction quality.</li>
+                    <li>Outcome: Documented techniques, images, and recommendations for future study.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-grid grid" style="gap:18px">
+                <div class="card fade-in">
+                    <h3>Get in touch</h3>
+                    <p class="muted">I’m open to mentorship, collaboration, and learning opportunities.</p>
+
+                    <form onsubmit="event.preventDefault();alert('Thanks! This demo form does not submit.');">
+                        <input type="text" placeholder="Your name" required>
+                        <input type="email" placeholder="Your email" required>
+                        <select>
+                            <option>How can I help?</option>
+                            <option>Mentorship</option>
+                            <option>Project collaboration</option>
+                            <option>Internship</option>
+                        </select>
+                        <textarea rows="4" placeholder="Message"></textarea>
+                        <button type="submit">Send message</button>
+                    </form>
+                </div>
+
+                <aside class="card fade-in">
+                    <h3>Quick contact</h3>
+                    <p class="muted">ERP ID: 24BTCSE0209</p>
+                    <p class="muted">Dev Bhoomi Uttarakhand University</p>
+
+                    <div style="margin-top:12px;display:flex;gap:10px">
+                        <a class="btn" href="#">Download CV</a>
+                        <a class="btn secondary" href="#">My GitHub</a>
+                    </div>
+
+                    <div style="margin-top:16px">
+                        <h4>Phone</h4>
+                        <p class="muted">+91 • (your number)</p>
+                        <h4 style="margin-top:8px">Email</h4>
+                        <p class="muted">your.email@example.com</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <footer>
+            <div style="margin-top:18px">Made with 💙 — Shah Alam Miyan • <span class="muted">2025</span></div>
+        </footer>
+    </div>
+
+    <script>
+        // Mobile menu toggle (very small JS — beginner friendly)
+        const menuBtn = document.getElementById('menuBtn');
+        menuBtn && menuBtn.addEventListener('click', () => {
+            const nav = document.querySelector('nav ul');
+            if (!nav) return;
+            const shown = nav.style.display === 'flex';
+            nav.style.display = shown ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.position = 'absolute';
+            nav.style.right = '18px';
+            nav.style.top = '70px';
+            nav.style.background = 'white';
+            nav.style.padding = '12px';
+            nav.style.borderRadius = '10px';
+            nav.style.boxShadow = 'var(--shadow)';
+        });
+    </script>
+
+</body>
+
+</html>
